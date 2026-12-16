@@ -158,6 +158,33 @@
         "Implemented AMOLED dark & light glassmorphic themes designed for low battery usage."
       ],
       "stack": ["Android", "Mobile App", "Google Play", "Glassmorphism UI", "Haptics", "Offline Storage"]
+    },
+    {
+      "id": 6,
+      "name": "myKosha – Private Vault",
+      "category": "mobile",
+      "context": "Android / AES-256 / Google Play",
+      "tagline": "Zero-knowledge offline photo & video vault with AES-256 GCM encryption, calculator/notes disguise, and decoy panic PIN.",
+      "description": "myKosha is a military-grade, zero-knowledge offline photo and video vault published on Google Play. Designed to keep private media 100% confidential on-device without cloud storage, account registration, or data tracking. Every photo and 4K video is encrypted with authenticated AES-256 GCM encryption with keys stored in the device hardware enclave, alongside a functional Calculator/Notes disguise, Decoy Vault (Panic PIN), biometric unlock, built-in HD viewer, and rapid batch import/restore.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.raunak.private_vault&hl=en_IN",
+      "icon": "mykosha-icon.png",
+      "badge": "Google Play Live",
+      "challenges": [
+        {
+          "title": "Hardware-Backed Encryption & Fast Media Playback",
+          "body": "Encrypting high-resolution photos and 4K videos with AES-256 GCM while keeping gallery browsing and playback smooth. Solved with hardware-enclave key storage and streaming decryption in the built-in HD viewer and video player."
+        },
+        {
+          "title": "Plausible Deniability & Disguise UX",
+          "body": "Protecting the vault under shoulder-surfing or forced-unlock scenarios. Engineered a working Calculator/Notes app disguise, a secondary Decoy Vault triggered by a Panic PIN, and inactivity auto-lock."
+        }
+      ],
+      "achievements": [
+        "Published and live on Google Play with 100% offline, zero-knowledge architecture and zero data tracking.",
+        "Implemented authenticated AES-256 GCM encryption with hardware enclave key storage and biometric unlock.",
+        "Built Calculator & Notes disguises, Decoy Vault (Panic PIN), nested albums, and rapid batch import/restore."
+      ],
+      "stack": ["Android", "AES-256 GCM", "Mobile App", "Google Play", "Biometrics", "Offline Storage"]
     }
   ]
 }

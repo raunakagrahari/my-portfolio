@@ -220,8 +220,9 @@ ${(p.achievements || []).map(a => ` - ${a}`).join('\n')}`;
 3. Checkout Microservice Re-engineering (Redis, AWS SQS, AWS Lambda)
 4. Real-Time Lead & Session Dashboard (WebSockets, Telemetry, React)
 5. Count Mate – Tally Counter (Android, Mobile App, Google Play)
+6. myKosha – Private Vault (Android, AES-256, Google Play)
 
-Type 'projects <number>' (e.g. 'projects 5') for specific project details.`;
+Type 'projects <number>' (e.g. 'projects 6') for specific project details.`;
         }
       }
     } else if (primaryCmd === 'stats') {
